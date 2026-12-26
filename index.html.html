@@ -1,0 +1,89 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hamburgueria Rodrigues | Lanches em Santa Martha, Vitória</title>
+<meta name="claude:search" content="Site da Hamburgueria Rodrigues, em Santa Martha, Vitória. Mostra horário, avaliações e endereço, e monta o pedido para enviar pelo WhatsApp. Visual vermelho e amarelo.">
+<meta name="description" content="Hamburgueria Rodrigues: lanches, porções e bebidas em Santa Martha, Vitória. Entrega, retirada e consumo no local.">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7e6;--tx:#2a0a06;--card:#fff;--red:#7a0c0c;--on:#fff3d6;--y:#ffc21a;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1d0705;--tx:#fbeed3;--card:#31100c;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1d0705;--tx:#fbeed3;--card:#31100c;color-scheme:dark}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--tx);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Lilita One',Impact,sans-serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(2.8rem,8vw,5.6rem)}h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:24px}
+a{color:inherit}.w{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:var(--red);color:var(--on)}
+header .w{display:flex;align-items:center;gap:18px;min-height:68px;flex-wrap:wrap}
+header img{width:52px;height:52px;border-radius:50%}
+.brand{font:1.3rem 'Lilita One',sans-serif;margin-right:auto}
+nav{display:flex;gap:22px}nav a{text-decoration:none;font-weight:600}
+#mb{display:none;background:none;border:2px solid var(--y);color:var(--on);border-radius:8px;padding:6px 12px;font:600 1rem Figtree,sans-serif}
+.btn{display:inline-block;background:var(--y);color:#2a0a06;font-weight:800;text-decoration:none;padding:14px 26px;border-radius:50px;border:2px solid var(--y)}
+.btn.o{background:none;color:inherit}.btn:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid #ff8a00;outline-offset:3px}
+.hero{background:var(--red);color:var(--on);padding:56px 0 72px}
+.hero .w{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+.hero p{margin:18px 0 26px;font-size:1.2rem;max-width:34ch}.acts{display:flex;gap:12px;flex-wrap:wrap}
+#st{display:inline-block;margin:0 0 20px;border:2px dashed var(--y);border-radius:8px;padding:4px 14px;font-size:1rem}
+.bg{width:min(300px,100%);margin:auto;display:grid;gap:5px;filter:drop-shadow(0 20px 14px #0006)}
+.bg i{display:block;height:24px;border-radius:14px;transition:margin .3s}
+.bg:hover i{margin-block:5px}
+.bg .t{height:100px;border-radius:150px 150px 18px 18px;background:radial-gradient(ellipse 5px 3px,#fff3d6 90%,#0000) 0 0/38px 29px,#e0912f}
+.bg .l{background:#5fa82e;border-radius:8px 30px}.bg .r{background:#d7331f;height:18px}.bg .q{background:var(--y);height:16px;border-radius:4px 4px 30px 30px}.bg .c{background:#4a1d0c;height:42px}.bg .b{background:#e0912f;height:46px;border-radius:12px 12px 46px 46px}
+section{padding:72px 0}
+.menu{display:grid;grid-template-columns:1fr 1fr}
+.menu a{display:block;padding:22px 16px 22px 0;border-top:3px solid var(--tx);text-decoration:none}
+.menu h3{font-size:2rem}.menu a:hover h3{text-decoration:underline var(--y) 5px}
+.rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+blockquote{background:var(--card);padding:24px;border-radius:4px 24px 24px 24px}
+cite{display:block;margin-top:12px;font-weight:800;font-style:normal}.s{color:#e59a00;letter-spacing:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{display:grid;gap:12px;background:var(--card);padding:24px;border-radius:20px}
+label{font-weight:600}input,select,textarea{width:100%;font:inherit;color:var(--tx);background:var(--bg);border:2px solid #a5725a;border-radius:10px;padding:10px;margin-top:4px}
+#er{color:#d7331f;font-weight:600}
+dt{font-weight:800;margin-top:16px}
+footer{background:var(--red);color:var(--on);padding:40px 0 100px;text-align:center}
+.wa{position:fixed;right:16px;bottom:16px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));background:#146c34;border-color:#146c34;color:#fff;box-shadow:0 6px 20px #0005;z-index:8}
+@media(max-width:760px){.hero .w,.two{grid-template-columns:1fr}#mb{display:block}nav{display:none;width:100%;flex-direction:column;padding-bottom:16px}nav.on{display:flex}}
+@media(max-width:480px){.menu{grid-template-columns:1fr}.brand{font-size:1.05rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<header><div class="w"><img src="data:image/jpeg;base64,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" alt="Logo da Hamburgueria Rodrigues"><span class="brand">Hamburgueria Rodrigues</span>
+<button id="mb" aria-expanded="false" aria-controls="nv">Menu</button>
+<nav id="nv"><a href="#cardapio">Cardápio</a><a href="#avaliacoes">Avaliações</a><a href="#pedido">Pedir</a><a href="#local">Onde estamos</a></nav></div></header>
+<main>
+<div class="hero"><div class="w"><div>
+<div id="st">Das 18:30 às 23:30, fechado às quartas</div>
+<h1>Bateu a fome? Chama a Rodrigues.</h1>
+<p>Delícias que alimentam sua fome e agradam seu paladar. Em Santa Martha, com entrega, retirada ou mesa no local.</p>
+<div class="acts"><a class="btn" href="#pedido">Montar meu pedido</a><a class="btn o" href="#cardapio">Ver cardápio</a></div></div>
+<div class="bg" aria-hidden="true"><i class="t"></i><i class="l"></i><i class="r"></i><i class="q"></i><i class="c"></i><i class="b"></i></div></div></div>
+<section id="cardapio"><div class="w"><h2>O que vai ser hoje?</h2>
+<p style="margin-bottom:24px">Escolha uma categoria e peça a lista com os preços do dia. Em média, R$ 20 a 40 por pessoa, segundo clientes no Google.</p>
+<div class="menu"></div></div></section>
+<section id="avaliacoes"><div class="w"><h2>Quem provou, recomenda</h2><div class="rv"></div></div></section>
+<section id="pedido"><div class="w two"><div><h2>Monte seu pedido</h2><p>Preencha, toque em enviar e o WhatsApp abre com a mensagem pronta. A loja confirma valores, taxa de entrega e tempo de espera.</p></div>
+<form novalidate>
+<label>Seu nome<input id="n" autocomplete="name"></label>
+<label>Como quer receber<select id="m"><option>Entrega</option><option>Retirada</option></select></label>
+<label id="ae">Endereço de entrega<input id="e" autocomplete="street-address"></label>
+<label>Seu pedido<textarea id="p" rows="4" placeholder="Lanches, porções, bebidas e observações"></textarea></label>
+<p id="er" role="alert"></p>
+<a class="btn" id="go" target="_blank" rel="noopener" href="https://wa.me/5527988815084">Enviar pelo WhatsApp</a></form></div></section>
+<section id="local"><div class="w two"><div><h2>Onde estamos</h2><p>R. Manoel Salustiano de Souza, 211<br>Santa Martha, Vitória, ES, 29046-610</p><p style="margin-top:20px"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hamburgueria+Rodrigues+R.+Manoel+Salustiano+de+Souza+211+Vit%C3%B3ria+ES">Abrir no mapa</a></p></div>
+<dl><dt>Horário</dt><dd>18:30 às 23:30. Quarta-feira não abrimos.</dd><dt>Atendimento</dt><dd>Entrega, retirada na porta e refeição no local.</dd><dt>Telefone e WhatsApp</dt><dd><a href="tel:+5527988815084">(27) 98881-5084</a></dd><dt>Instagram</dt><dd><a target="_blank" rel="noopener" href="https://www.instagram.com/hamburgueriarodrigues_/">@hamburgueriarodrigues_</a></dd></dl></div></section>
+</main><footer><div class="w">Hamburgueria Rodrigues, Santa Martha, Vitória</div></footer>
+<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/5527988815084">WhatsApp</a>
+<script>
+const $=s=>document.querySelector(s),W='https://wa.me/5527988815084?text=';
+[['Tradicionais','Os clássicos da casa'],['Gourmet','Para quem quer caprichar'],['Porções','Para dividir na mesa ou em casa'],['Bebidas','Para acompanhar o lanche']].forEach(([t,d])=>$('.menu').insertAdjacentHTML('beforeend',`<a target="_blank" rel="noopener" href="${W+encodeURIComponent('Olá! Pode me enviar o cardápio de '+t+'?')}"><h3>${t}</h3><p>${d}. Pedir a lista no WhatsApp</p></a>`));
+[['Melhor lanche da região suculento maravilhoso super indico','Mônica Costa'],['Muito bom!!!! o lanche e excelente muito saboroso e suculento recomendo para todos','Jonas Mathias'],['Atendimento excelente.','Beatriz Ferreira Goes'],['Muito bom o lanche','Vanessa Souza'],['Muito bom, o lanche é 1000.','gilsilane silveira']].forEach(([t,a])=>$('.rv').insertAdjacentHTML('beforeend',`<blockquote><div class="s" role="img" aria-label="5 de 5 estrelas">★★★★★</div><p>${t}</p><cite>${a}, no Google</cite></blockquote>`));
+$('#mb').onclick=()=>$('#mb').setAttribute('aria-expanded',$('#nv').classList.toggle('on'));
+$('#nv').onclick=()=>{$('#nv').classList.remove('on');$('#mb').setAttribute('aria-expanded',false)};
+const msg=()=>{const d=$('#m').value=='Entrega';$('#ae').hidden=!d;$('#go').href=W+encodeURIComponent(`Olá! Meu nome é ${$('#n').value}.\n${$('#m').value}${d?': '+$('#e').value:''}\nPedido: ${$('#p').value}`)};
+$('form').oninput=msg;$('form').onsubmit=e=>e.preventDefault();
+$('#go').onclick=e=>{msg();const ok=$('#n').value.trim()&&$('#p').value.trim()&&($('#m').value!='Entrega'||$('#e').value.trim());$('#er').textContent=ok?'':'Preencha nome, pedido e, para entrega, o endereço.';if(!ok)e.preventDefault()};
+function status(){const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'})),t=d.getHours()*60+d.getMinutes(),w=d.getDay();$('#st').textContent=w==3?'Hoje é quarta, estamos fechados':t>=1110&&t<1410?'Aberto agora, até 23:30':t<1110?'Abrimos hoje às 18:30':'Fechado agora. Atendemos das 18:30 às 23:30, menos quarta'}
+status();setInterval(status,60000);
+</script></body></html>
